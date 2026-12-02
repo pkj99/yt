@@ -1,814 +1,874 @@
 {
-    "update_time": "2026-10-28 15:30:18",
+    "update_time": "2026-12-02 23:36:29",
     "channels": {
         "新聞": [
             {
                 "id": "m_dhMSvUCIc",
-                "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台 2026-10-28 15:25",
+                "title": "🔴LIVE：【股神巴菲特辭世】TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台 2026-12-02 23:28",
                 "thumbnail": "https://i.ytimg.com/vi/m_dhMSvUCIc/hqdefault.jpg",
                 "channel": "TVBS NEWS"
             },
             {
-                "id": "V1p33hqPrUk",
-                "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송 2026-10-28 15:25",
-                "thumbnail": "https://i.ytimg.com/vi/V1p33hqPrUk/hqdefault.jpg",
-                "channel": "Taiwan EBC News"
-            },
-            {
                 "id": "ylYJSBUgaMA",
-                "title": "🟢LIVE 民視新聞24小時直播  FTV 新聞直播｜Taiwan News Live｜台湾ニュース Live｜대만 뉴스 방송 Live @FTV_News 2026-10-28 15:25",
+                "title": "🟢LIVE 民視新聞24小時直播  FTV 新聞直播｜Taiwan News Live｜台湾ニュース Live｜대만 뉴스 방송 Live @FTV_News 2026-12-02 23:27",
                 "thumbnail": "https://i.ytimg.com/vi/ylYJSBUgaMA/hqdefault.jpg",
                 "channel": "民視新聞網 Formosa TV News network"
             },
             {
                 "id": "TCnaIE_SAtM",
-                "title": "中視新聞LIVE直播頻道24小時線上直播｜Taiwan CTV news HD 24h live news |台湾のCTV ニュースHD 대만 24시간 뉴스채널  | (生放送) 2026-10-28 15:25",
+                "title": "中視新聞LIVE直播頻道24小時線上直播｜Taiwan CTV news HD 24h live news |台湾のCTV ニュースHD 대만 24시간 뉴스채널  | (生放送) 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/TCnaIE_SAtM/hqdefault.jpg",
                 "channel": "中視新聞 HD直播頻道｜Taiwan CTV news HD Live"
             },
             {
                 "id": "vr3XyVCR4T0",
-                "title": "【#中天新聞不斷電直播Live】 CTI中天新聞24小時HD新聞直播 │ CTITV Taiwan News HD Live｜台湾のHDニュース放送｜ 대만 HD 뉴스 방송@中天電視CtiTv 2026-10-28 15:25",
+                "title": "【#中天新聞不斷電直播Live】 CTI中天新聞24小時HD新聞直播 │ CTITV Taiwan News HD Live｜台湾のHDニュース放送｜ 대만 HD 뉴스 방송@中天電視CtiTv 2026-12-02 23:27",
                 "thumbnail": "https://i.ytimg.com/vi/vr3XyVCR4T0/hqdefault.jpg",
                 "channel": "中天電視"
             },
             {
                 "id": "wM0g8EoUZ_E",
-                "title": "#LIVE: 華視新聞直播 CH52 | Taiwan CTS News | 台湾のニュースを24時間配信 | 대만 24시간 뉴스채널 | 24小時 線上看 LIVE新聞【On Air】 2026-10-28 15:25",
+                "title": "#LIVE: 華視新聞直播 CH52 | Taiwan CTS News | 台湾のニュースを24時間配信 | 대만 24시간 뉴스채널 | 24小時 線上看 LIVE新聞【On Air】 2026-12-02 23:27",
                 "thumbnail": "https://i.ytimg.com/vi/wM0g8EoUZ_E/hqdefault.jpg",
                 "channel": "華視新聞 CH52"
             },
             {
                 "id": "6IquAgfvYmc",
-                "title": "寰宇新聞24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송 2026-10-28 15:25",
+                "title": "寰宇新聞24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/6IquAgfvYmc/hqdefault.jpg",
                 "channel": "寰宇新聞 頻道"
             },
             {
-                "id": "5n0y6b0Q25o",
-                "title": "鏡新聞 線上看 24小時 新聞直播｜mnews Taiwan News 24H Live｜台湾のニュース24時間オンライン放送 2026-10-28 15:25",
-                "thumbnail": "https://i.ytimg.com/vi/5n0y6b0Q25o/hqdefault.jpg",
-                "channel": "鏡新聞"
-            },
-            {
                 "id": "yeYC0mbSIOo",
-                "title": "🔴LIVE 三立新聞 CH54頻道｜Taiwan SET News 24h Live｜@setnews-ch54​ 2026-10-28 15:25",
+                "title": "🔴LIVE 三立新聞 CH54頻道｜ 24小時即時新聞｜Taiwan SET News 24h Live｜@setnews-ch54 2026-12-02 23:27",
                 "thumbnail": "https://i.ytimg.com/vi/yeYC0mbSIOo/hqdefault.jpg",
                 "channel": "Taiwan SETNEWS Live  Channel"
             },
             {
                 "id": "w87VGpgd90U",
-                "title": "寰宇新聞台灣台 24小時直播｜TaiwanNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中  @globalnewstw 2026-10-28 15:25",
+                "title": "寰宇新聞台灣台 24小時直播｜TaiwanNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中  @globalnewstw 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/w87VGpgd90U/hqdefault.jpg",
                 "channel": "寰宇新聞 頻道"
             },
             {
                 "id": "9iRAqBMakXY",
-                "title": "台視新聞台HD 24 小時線上直播｜TAIWAN TTV NEWS HD (Live)｜台湾のTTV ニュースHD (生放送)｜대만 뉴스 라이브 2026-10-28 15:25",
+                "title": "台視新聞台HD 24 小時線上直播｜TAIWAN TTV NEWS HD (Live)｜台湾のTTV ニュースHD (生放送)｜대만 뉴스 라이브 2026-12-02 23:28",
                 "thumbnail": "https://i.ytimg.com/vi/9iRAqBMakXY/hqdefault.jpg",
                 "channel": "台視新聞 TTV NEWS"
-            },
-            {
-                "id": "baDV1O5EBP0",
-                "title": "中視新聞LIVE直播頻道24小時線上直播｜Taiwan CTV news HD 24h live news |台湾のCTV ニュースHD 대만 24시간 뉴스채널 2026-10-28 15:25",
-                "thumbnail": "https://i.ytimg.com/vi/baDV1O5EBP0/hqdefault.jpg",
-                "channel": "中視新聞"
-            },
-            {
-                "id": "svRjnhR3YEY",
-                "title": "#LIVE【前進新台灣】沈伯洋\"台客金項鍊\"戀愛實境秀...笑翻網友!蔣\"山寨洋流\"戰術?台北2份民調大不同?雙北\"洋流慧聚\"小英再助攻!白小雞爆\"蔣失小草票\"｜王偊菁 主持｜20261028 2026-10-28 15:25",
-                "thumbnail": "https://i.ytimg.com/vi/svRjnhR3YEY/hqdefault.jpg",
-                "channel": "前進新台灣"
             }
         ],
         "電視劇": [
             {
                 "id": "C6gYqSHLRw4",
-                "title": "公共電視 13頻道 網路直播 PTS Live 2026-10-28 15:26",
+                "title": "公共電視 13頻道 網路直播 PTS Live 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/C6gYqSHLRw4/hqdefault.jpg",
                 "channel": "公視 網路直播頻道"
             },
             {
                 "id": "dgnnYeyqbRU",
-                "title": "《知否知否應是綠肥紅瘦》24小時不間斷馬拉松直播｜GTV DRAMA 八大劇樂部 2026-10-28 15:26",
+                "title": "《知否知否應是綠肥紅瘦》24小時不間斷馬拉松直播｜GTV DRAMA 八大劇樂部 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/dgnnYeyqbRU/hqdefault.jpg",
                 "channel": "GTV DRAMA 八大劇樂部"
             },
             {
                 "id": "18ypxNBbMYY",
-                "title": "《琅琊榜》24小時馬拉松直播｜胡歌 劉濤 王凱 靳東 黃維德 吳磊｜GTV DRAMA 八大劇樂部 2026-10-28 15:26",
+                "title": "《琅琊榜》24小時馬拉松直播｜胡歌 劉濤 王凱 靳東 黃維德 吳磊｜GTV DRAMA 八大劇樂部 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/18ypxNBbMYY/hqdefault.jpg",
                 "channel": "GTV DRAMA 八大劇樂部"
             },
             {
                 "id": "GjXBXz5dl6E",
-                "title": "【親戚不計較】陪你鬥嘴鼓 | 24H不斷電馬拉松LIVE | 卓勝利 李王羅 潘麗麗 沛小嵐 | 四季線上 2026-10-28 15:26",
+                "title": "【親戚不計較】陪你鬥嘴鼓 | 24H不斷電馬拉松LIVE | 卓勝利 李王羅 潘麗麗 沛小嵐 | 四季線上 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/GjXBXz5dl6E/hqdefault.jpg",
                 "channel": "四季線上4gTV"
             },
             {
-                "id": "TXKWbIPgD_8",
-                "title": "#廉政英雄 Justice Heroes‧民視戲劇馬拉松 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/TXKWbIPgD_8/hqdefault.jpg",
-                "channel": "民視戲劇館 Formosa TV Dramas"
-            },
-            {
-                "id": "HKDuzWlyGts",
-                "title": "《終極系列》24HR馬拉松直播🔥Party time!! 24 hours non-stop🔥 @KOONERETURN 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/HKDuzWlyGts/hqdefault.jpg",
-                "channel": "終極系列"
-            },
-            {
-                "id": "65bIk97v35Q",
-                "title": "新兵日記 高清修復版全球首播 Rookies' Diary 全集‧24H馬拉松不間斷直播 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/65bIk97v35Q/hqdefault.jpg",
-                "channel": "民視戲劇館 Formosa TV Dramas"
-            },
-            {
-                "id": "eHe-Sf016R0",
-                "title": "【去有風的地方-李現、劉亦菲】-24小時LIVE馬拉松 火熱全劇播出 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/eHe-Sf016R0/hqdefault.jpg",
-                "channel": "愛爾達影劇台"
-            },
-            {
-                "id": "7syefcmbpFE",
-                "title": "【金庸經典-射鵰三部曲之三】倚天屠龍記LIVE爆肝直播-曾舜晞、陳鈺琪、祝緒丹、林雨申、周海媚、曹曦月、黑子、宗峰岩、楊明娜｜The Heaven Sword and the Dragon Saber 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/7syefcmbpFE/hqdefault.jpg",
-                "channel": "愛爾達綜合台"
-            },
-            {
-                "id": "TE5Msg_hAgY",
-                "title": "《蠟筆小新TV版》馬拉松直播🖍️｜𝖬𝗂𝗌𝗍𝖾𝗋 𝖣𝗈𝗇𝗎𝗍蠟筆小新聯名甜甜圈 9/29 新登場!!｜每週一至五 18:00~19:20 直播休息，一起在台視看小新｜Muse木棉花 闔家歡 免費看 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/TE5Msg_hAgY/hqdefault.jpg",
-                "channel": "Muse木棉花-闔家歡"
-            },
-            {
                 "id": "h3A3Yo2GGiU",
-                "title": "🔴【24H直播】全是套路！看《#三國》梟雄如何「演」出天下？爾虞我詐巔峰對決｜#龍華電視 2026-10-28 15:26",
+                "title": "🔴【24H直播】全是套路！看《#三國》梟雄如何「演」出天下？爾虞我詐巔峰對決｜#龍華電視 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/h3A3Yo2GGiU/hqdefault.jpg",
                 "channel": "龍華電視"
             },
             {
+                "id": "jAX6TIKSPio",
+                "title": "《蠟筆小新劇場版系列》馬拉松直播🖍️播出範圍詳見說明欄｜Muse木棉花 闔家歡 免費看 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/jAX6TIKSPio/hqdefault.jpg",
+                "channel": "Muse木棉花-闔家歡"
+            },
+            {
+                "id": "65bIk97v35Q",
+                "title": "新兵日記 高清修復版全球首播 Rookies' Diary 全集‧24H馬拉松不間斷直播 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/65bIk97v35Q/hqdefault.jpg",
+                "channel": "民視戲劇館 Formosa TV Dramas"
+            },
+            {
+                "id": "HKDuzWlyGts",
+                "title": "《終極系列》24HR馬拉松直播🔥Party time!! 24 hours non-stop🔥 @KOONERETURN 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/HKDuzWlyGts/hqdefault.jpg",
+                "channel": "終極系列"
+            },
+            {
+                "id": "TE5Msg_hAgY",
+                "title": "《蠟筆小新TV版》馬拉松直播🖍️｜每週一至五 18:00~19:20 直播休息，一起在台視看小新｜Muse木棉花 闔家歡 免費看 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/TE5Msg_hAgY/hqdefault.jpg",
+                "channel": "Muse木棉花-闔家歡"
+            },
+            {
+                "id": "eHe-Sf016R0",
+                "title": "【去有風的地方-李現、劉亦菲】-24小時LIVE馬拉松 火熱全劇播出 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/eHe-Sf016R0/hqdefault.jpg",
+                "channel": "愛爾達影劇台"
+            },
+            {
                 "id": "K2qsju6byIg",
-                "title": "#藍色水玲瓏‧民視戲劇馬拉松 2026-10-28 15:26",
+                "title": "#藍色水玲瓏‧民視戲劇馬拉松 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/K2qsju6byIg/hqdefault.jpg",
                 "channel": "民視戲劇館 Formosa TV Dramas"
             },
             {
                 "id": "BuKS_f0hvPU",
-                "title": "#特戰英雄 高清修復版全集‧24H馬拉松不間斷直播 2026-10-28 15:26",
+                "title": "#特戰英雄 高清修復版全集‧24H馬拉松不間斷直播 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/BuKS_f0hvPU/hqdefault.jpg",
                 "channel": "民視戲劇館 Formosa TV Dramas"
             },
             {
-                "id": "OhA_G0s9pqw",
-                "title": "《現代嘉慶君EP1-EP60》 24H不間斷 馬拉松直播｜24hrs Non-Stop｜豬哥亮、陳亞蘭、呂雪鳳 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/OhA_G0s9pqw/hqdefault.jpg",
-                "channel": "華視綜藝頻道"
+                "id": "8bEMj5DOujQ",
+                "title": "《葬送的芙莉蓮S1+S2》馬拉松直播✨｜Muse木棉花 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/8bEMj5DOujQ/hqdefault.jpg",
+                "channel": "Muse木棉花-TW"
             },
             {
                 "id": "FOrcD6iEUso",
-                "title": "直播中 ▶ #我的老師叫小賀‧24H馬拉松不間斷直播 2026-10-28 15:26",
+                "title": "直播中 ▶ #我的老師叫小賀‧24H馬拉松不間斷直播 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/FOrcD6iEUso/hqdefault.jpg",
                 "channel": "民視戲劇館 Formosa TV Dramas"
             },
             {
-                "id": "4aCR7vhpnhI",
-                "title": "🔴 [No Ads] 24/7 Slow Piano 🌿 Calm, cozy piano music for Relaxation, Work, Study & Yoga, LIVE Radio 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/4aCR7vhpnhI/hqdefault.jpg",
-                "channel": "Pure Music Moments"
+                "id": "g4pN3pK1XvY",
+                "title": "《我們這一家》🍢馬拉松直播｜Muse木棉花 闔家歡 免費看 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/g4pN3pK1XvY/hqdefault.jpg",
+                "channel": "Muse木棉花-闔家歡"
+            },
+            {
+                "id": "G8CKPKEXNf4",
+                "title": "🔴小資女孩第一年的社畜人生！新鮮的肝記得要下班不加班！｜柯佳嬿 邱澤 温昇豪 蔡淑臻 李沛旭 郭書瑤｜24小時不間斷直播｜三立戲劇 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/G8CKPKEXNf4/hqdefault.jpg",
+                "channel": "三立戲劇"
             },
             {
                 "id": "ESCvRS78MBk",
-                "title": "宿命愛情【九重紫LIVE】24小時直播-孟子義、李昀銳 主演｜Blossom 2026-10-28 15:26",
+                "title": "宿命愛情【九重紫LIVE】24小時直播-孟子義、李昀銳 主演｜Blossom 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/ESCvRS78MBk/hqdefault.jpg",
                 "channel": "愛爾達綜合台"
             },
             {
                 "id": "Zn_nwouK0pQ",
-                "title": "【24H直播】《光陰的故事》全集馬拉松📺 回到自強一村🏠找回眷村歲月最純真的感動！ 2026-10-28 15:26",
+                "title": "【24H直播】《光陰的故事》全集馬拉松📺 回到自強一村🏠找回眷村歲月最純真的感動！ 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/Zn_nwouK0pQ/hqdefault.jpg",
                 "channel": "中視經典戲劇"
             },
             {
-                "id": "LifgWpNjkdI",
-                "title": "🔴是美食還是戀愛的對決？🥘│極品絕配｜24H不間斷直播｜24hrs Non-Stop 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/LifgWpNjkdI/hqdefault.jpg",
-                "channel": "三立戲劇"
-            },
-            {
-                "id": "OyTd6lXP32Y",
-                "title": "【金庸經典-射鵰三部曲之二】神鵰俠侶LIVE爆肝直播-陳曉、陳妍希、張馨予、吳磊、毛曉彤、黑子、邱心志、張天陽、張哲瀚、鄭業成、李銘順｜The Romance of the Condor Heroes 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/OyTd6lXP32Y/hqdefault.jpg",
-                "channel": "愛爾達綜合台"
-            },
-            {
-                "id": "G8CKPKEXNf4",
-                "title": "小資女孩第一年的社畜人生！新鮮的肝記得要下班不加班！｜柯佳嬿 邱澤 温昇豪 蔡淑臻 李沛旭 郭書瑤｜24小時不間斷直播｜三立戲劇 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/G8CKPKEXNf4/hqdefault.jpg",
-                "channel": "三立戲劇"
-            },
-            {
-                "id": "DGwe3cz85GA",
-                "title": "《進擊的巨人S1-S4 (完結篇)》馬拉松直播🏇🔥｜Muse木棉花 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/DGwe3cz85GA/hqdefault.jpg",
-                "channel": "Muse木棉花-TW"
-            },
-            {
                 "id": "awdQC4qTRdE",
-                "title": "🔴兩個爸爸一個家 最暖父女日常！💖│兩個爸爸｜24H不間斷直播｜24hrs Non-Stop 2026-10-28 15:26",
+                "title": "🔴兩個爸爸一個家 最暖父女日常！💖│兩個爸爸｜24H不間斷直播｜24hrs Non-Stop 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/awdQC4qTRdE/hqdefault.jpg",
                 "channel": "Vidol TV"
             },
             {
-                "id": "qZ1sr-gvc54",
-                "title": "【🌸24H直播】十里桃林三生約，三世情緣永相隨 【三生三世十里桃花】 24小時不間斷直播 #經典戲劇看中視 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/qZ1sr-gvc54/hqdefault.jpg",
-                "channel": "中視經典戲劇"
-            },
-            {
                 "id": "gLBwyVXe_Xo",
-                "title": "【24H直播】不再心猿意馬，唯你馬首是瞻《#軍師聯盟》 @ltv_tw #龍華電視 2026-10-28 15:26",
+                "title": "【24H直播】不再心猿意馬，唯你馬首是瞻《#軍師聯盟》 @ltv_tw #龍華電視 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/gLBwyVXe_Xo/hqdefault.jpg",
                 "channel": "龍華電視"
             },
             {
-                "id": "KL27L3XujBM",
-                "title": "🔴【24H直播】從乞丐到皇帝的傳奇人生 《#朱元璋》  @ltv_tw  #龍華電視 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/KL27L3XujBM/hqdefault.jpg",
-                "channel": "龍華電視"
+                "id": "H7HIw9E6AHI",
+                "title": "【#超級冰冰Show】24H馬拉松直播🎤大咖雲集 金曲不斷！ 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/H7HIw9E6AHI/hqdefault.jpg",
+                "channel": "民視 超級冰冰Show"
             },
             {
-                "id": "eP5gJqD8vB8",
-                "title": "意難忘‧24H馬拉松不間斷直播 [即時申訴、報錯網址：https://reurl.cc/3k2gaX] 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/eP5gJqD8vB8/hqdefault.jpg",
-                "channel": "民視戲劇館 Formosa TV Dramas"
-            },
-            {
-                "id": "VaTLqXjEz0k",
-                "title": "锦绣中华剧好看🎀24h马拉松直播🏃‍♂️【ENG SUB】《雍正王朝The Era of Emperor Yongzheng》九子夺嫡 💥皇家的权谋之术【CCTV电视剧直播】 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/VaTLqXjEz0k/hqdefault.jpg",
-                "channel": "CCTV电视剧"
-            },
-            {
-                "id": "Z0Nz1cAAUIY",
-                "title": "🔴恭喜威妮CP💖真愛粉快來！兩人定情戲劇一次看！🏹｜真愛趁現在+真愛黑白配｜24H不間斷直播｜24hrs Non-Stop 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/Z0Nz1cAAUIY/hqdefault.jpg",
-                "channel": "Vidol TV"
-            },
-            {
-                "id": "g4pN3pK1XvY",
-                "title": "《我們這一家》🍢馬拉松直播｜Muse木棉花 闔家歡 免費看 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/g4pN3pK1XvY/hqdefault.jpg",
-                "channel": "Muse木棉花-闔家歡"
+                "id": "qZ1sr-gvc54",
+                "title": "【🌸24H直播】十里桃林三生約，三世情緣永相隨 【三生三世十里桃花】 24小時不間斷直播 #經典戲劇看中視 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/qZ1sr-gvc54/hqdefault.jpg",
+                "channel": "中視經典戲劇"
             },
             {
                 "id": "_XrgiTb4B40",
-                "title": "《終極三國｜K.O.3an Guo》24小時不間斷馬拉松直播🔥24 hours non-stop🔥 @KOONERETURN 2026-10-28 15:26",
+                "title": "《終極三國｜K.O.3an Guo》24小時不間斷馬拉松直播🔥24 hours non-stop🔥 @KOONERETURN 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/_XrgiTb4B40/hqdefault.jpg",
                 "channel": "終極系列"
             },
             {
-                "id": "t4IqvJ9eMI0",
-                "title": "峥嵘岁月光影录✨24h马拉松直播🏃‍♂️三国英雄集结！权谋与忠义的较量！《三国演义》直播 带你领略英雄传奇！【CCTV电视剧直播】 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/t4IqvJ9eMI0/hqdefault.jpg",
-                "channel": "CCTV电视剧"
+                "id": "5sFglcMEm7I",
+                "title": "【怪奇聊天室】57怪奇物語頻道24小時線上直播｜Taiwan StrangerThings 24h live program｜精選合集 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/5sFglcMEm7I/hqdefault.jpg",
+                "channel": "57怪奇物語"
             },
             {
                 "id": "M9NCwwyUPpQ",
-                "title": "《中華一番！》每天不間斷 馬拉松直播🍜｜Muse木棉花 闔家歡 免費看 2026-10-28 15:26",
+                "title": "《中華一番！》每天不間斷 馬拉松直播🍜｜Muse木棉花 闔家歡 免費看 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/M9NCwwyUPpQ/hqdefault.jpg",
                 "channel": "Muse木棉花-闔家歡"
             },
             {
-                "id": "iP7T4Om1T-w",
-                "title": "🔴香蜜沉沉燼如霜✨｜24小時不斷電直播 Ashes of Love 24 Hours Live｜楊紫 鄧倫 羅雲熙 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/iP7T4Om1T-w/hqdefault.jpg",
-                "channel": "中天快點看劇"
+                "id": "eP5gJqD8vB8",
+                "title": "意難忘‧24H馬拉松不間斷直播 [即時申訴、報錯網址：https://reurl.cc/3k2gaX] 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/eP5gJqD8vB8/hqdefault.jpg",
+                "channel": "民視戲劇館 Formosa TV Dramas"
             },
             {
                 "id": "1ErR9tMU9b8",
-                "title": "《It Started With A Kiss》+《They Kiss Again》 24 hours non stop😘｜惡作劇之吻馬拉松直播｜GTV DRAMA English 2026-10-28 15:26",
+                "title": "《It Started With A Kiss》+《They Kiss Again》 24 hours non stop😘｜惡作劇之吻馬拉松直播｜GTV DRAMA English 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/1ErR9tMU9b8/hqdefault.jpg",
                 "channel": "GTV DRAMA English"
             },
             {
+                "id": "VaTLqXjEz0k",
+                "title": "24h马拉松直播🏃‍♂️【ENG SUB】《雍正王朝The Era of Emperor Yongzheng》九子夺嫡 💥皇家的权谋之术【CCTV电视剧直播】 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/VaTLqXjEz0k/hqdefault.jpg",
+                "channel": "CCTV电视剧"
+            },
+            {
                 "id": "qIczNIvPNK0",
-                "title": "《步步驚心》24小時馬拉松直播｜劉詩詩/吳奇隆/鄭嘉穎/袁弘/林更新/葉祖新｜GTV DRAMA 八大劇樂部 2026-10-28 15:26",
+                "title": "《步步驚心》24小時馬拉松直播｜劉詩詩/吳奇隆/鄭嘉穎/袁弘/林更新/葉祖新｜GTV DRAMA 八大劇樂部 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/qIczNIvPNK0/hqdefault.jpg",
                 "channel": "GTV DRAMA 八大劇樂部"
             },
             {
-                "id": "grbBHMktntk",
-                "title": "《花樣少年少女》24小時馬拉松直播 [ENG SUB]｜24hr of “Hanazakarino Kimitachihe”🌼👦🏻👩🏻💘 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/grbBHMktntk/hqdefault.jpg",
-                "channel": "GTV DRAMA 八大劇樂部"
+                "id": "t4IqvJ9eMI0",
+                "title": "24h马拉松直播🏃‍♂️三国英雄集结！权谋与忠义的较量！《三国演义》直播 带你领略英雄传奇！【CCTV电视剧直播】 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/t4IqvJ9eMI0/hqdefault.jpg",
+                "channel": "CCTV电视剧"
+            },
+            {
+                "id": "LbA6ncKcUX0",
+                "title": "注定好的事 命中的機率就是100%💖｜命中注定我愛你｜陳喬恩 阮經天 陳楚河 白歆惠｜24H不間斷直播｜24hrs Non-Stop 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/LbA6ncKcUX0/hqdefault.jpg",
+                "channel": "Vidol TV"
+            },
+            {
+                "id": "clQL5keqAEQ",
+                "title": "24h马拉松直播🏃‍♂️【ENG SUB】《康熙王朝Kangxi Dynasty》千古一帝💥康熙帝的传奇一生【CCTV电视剧直播】 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/clQL5keqAEQ/hqdefault.jpg",
+                "channel": "CCTV电视剧"
+            },
+            {
+                "id": "Z0Nz1cAAUIY",
+                "title": "🔴恭喜威妮CP💖真愛粉快來！兩人定情戲劇一次看！🏹｜真愛趁現在+真愛黑白配｜24H不間斷直播｜24hrs Non-Stop 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/Z0Nz1cAAUIY/hqdefault.jpg",
+                "channel": "Vidol TV"
+            },
+            {
+                "id": "BmMw93cWGfI",
+                "title": "🔴【我的自由年代】對自由有多大的理解，就有多大的自由！初次邂逅 從城東宿舍開始｜24HR LIVE直播 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/BmMw93cWGfI/hqdefault.jpg",
+                "channel": "三立娛樂"
+            },
+            {
+                "id": "sGdUaM5pJ9Y",
+                "title": "🔴高清重現！《神機妙算劉伯溫》全集馬拉松震撼登場！(Live Streaming ) 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/sGdUaM5pJ9Y/hqdefault.jpg",
+                "channel": "台視時光機 "
             },
             {
                 "id": "uuxP8pEyKDw",
-                "title": "24h 马拉松直播🏃‍♀️【潜伏 全集】高清不卡｜孙红雷和姚晨假扮夫妻，演绎一曲险象环生的谍战情缘 ｜百纳独播剧场 2026-10-28 15:26",
+                "title": "24h 马拉松直播🏃‍♀️【潜伏 全集】高清不卡｜孙红雷和姚晨假扮夫妻，演绎一曲险象环生的谍战情缘 ｜百纳独播剧场 2026-12-02 23:29",
                 "thumbnail": "https://i.ytimg.com/vi/uuxP8pEyKDw/hqdefault.jpg",
                 "channel": "百纳经典独播剧场"
+            },
+            {
+                "id": "iP7T4Om1T-w",
+                "title": "🔴香蜜沉沉燼如霜✨｜24小時不斷電直播 Ashes of Love 24 Hours Live｜楊紫 鄧倫 羅雲熙 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/iP7T4Om1T-w/hqdefault.jpg",
+                "channel": "中天快點看劇"
+            },
+            {
+                "id": "b3YONRF5LUI",
+                "title": "🔴這一秒過火🔥｜24小時不斷電直播 24 Hours Live｜張凌赫  王楚然 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/b3YONRF5LUI/hqdefault.jpg",
+                "channel": "中天快點看劇"
+            },
+            {
+                "id": "MnGcjoHGesU",
+                "title": "錦繡未央｜馬拉松直播｜1-54全集線上看｜羅晉 唐嫣 吳建豪 毛曉彤 李心艾 主演 2026-12-02 23:29",
+                "thumbnail": "https://i.ytimg.com/vi/MnGcjoHGesU/hqdefault.jpg",
+                "channel": "緯來戲劇43頻道"
             }
         ],
         "綜藝": [
             {
+                "id": "C6gYqSHLRw4",
+                "title": "公共電視 13頻道 網路直播 PTS Live 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/C6gYqSHLRw4/hqdefault.jpg",
+                "channel": "公視 網路直播頻道"
+            },
+            {
                 "id": "ADDSmXoPDY8",
-                "title": "【🔴24H直播】豬哥亮＆陳亞蘭《萬秀豬王》爆笑劇場🤣 24小時直播馬拉松不間斷 #豬哥亮 #陳亞蘭 #呂雪鳳 #LIVE @ctvent_classic 2026-10-28 15:26",
+                "title": "【🔴24H直播】豬哥亮＆陳亞蘭《萬秀豬王》爆笑劇場🤣 24小時直播馬拉松不間斷 #豬哥亮 #陳亞蘭 #呂雪鳳 #LIVE @ctvent_classic 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/ADDSmXoPDY8/hqdefault.jpg",
                 "channel": "中視經典綜藝"
             },
             {
                 "id": "0ePhPlTJbGo",
-                "title": "《天才衝衝衝完整集數903-915》  24H不間斷 馬拉松直播｜24hrs Non-Stop｜曾國城 徐乃麟 張文綺 徐凱希 #live 2026-10-28 15:26",
+                "title": "《天才衝衝衝完整集數968-980》  24H不間斷 馬拉松直播｜24hrs Non-Stop｜曾國城 徐乃麟 張文綺 徐凱希 #live 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/0ePhPlTJbGo/hqdefault.jpg",
                 "channel": "華視綜藝頻道"
             },
             {
                 "id": "UJgN7q6jpns",
-                "title": "【LIVE】《飢餓遊戲》點閱人氣榜｜孫協志 王仁甫 許孟哲 蔡黃汝 峮峮｜完整版馬拉松直播｜ Hunger Games 24 Hours Live｜ 2026-10-28 15:26",
+                "title": "【LIVE】《飢餓遊戲》點閱人氣榜｜孫協志 王仁甫 許孟哲 蔡黃汝 峮峮｜完整版馬拉松直播｜ Hunger Games 24 Hours Live｜ 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/UJgN7q6jpns/hqdefault.jpg",
                 "channel": "飢餓遊戲Hunger Games"
             },
             {
-                "id": "6TsaEYaKueE",
-                "title": "【LIVE】🤹‍♂️🤹‍♂️《飢餓遊戲》一次播到飽 孫協志 王仁甫 許孟哲 蔡黃汝 峮峮🤹‍♂️🤹‍♂️｜24小時不斷電直播｜ Hunger Games 24 Hours Live｜ 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/6TsaEYaKueE/hqdefault.jpg",
-                "channel": "飢餓遊戲Hunger Games"
+                "id": "v8MUGB4vst8",
+                "title": "豬哥會社 Chu Ke-Liang's Return 24H馬拉松不間斷直播[客服網址：discord.gg/DNuE7AZ] 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/v8MUGB4vst8/hqdefault.jpg",
+                "channel": "豬哥會社"
             },
             {
                 "id": "OhA_G0s9pqw",
-                "title": "《現代嘉慶君EP1-EP60》 24H不間斷 馬拉松直播｜24hrs Non-Stop｜豬哥亮、陳亞蘭、呂雪鳳 2026-10-28 15:26",
+                "title": "《現代嘉慶君EP1-EP60》 24H不間斷 馬拉松直播｜24hrs Non-Stop｜豬哥亮、陳亞蘭、呂雪鳳 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/OhA_G0s9pqw/hqdefault.jpg",
                 "channel": "華視綜藝頻道"
             },
             {
                 "id": "cimbpAZUjzw",
-                "title": "🔴東森綜合2台頻道 24 小時直播｜EBC Variety Shows 24h live｜台湾EBCバラエティ番組24 時間オンライン放送｜대만 버라이어티 쇼 생방송 2026-10-28 15:26",
+                "title": "🔴東森綜合2台頻道 24 小時直播｜EBC Variety Shows 24h live｜台湾EBCバラエティ番組24 時間オンライン放送｜대만 버라이어티 쇼 생방송 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/cimbpAZUjzw/hqdefault.jpg",
                 "channel": "東森綜合台"
             },
             {
                 "id": "9gx5EIyHmsw",
-                "title": "【綜藝一級棒】24小時直播 歡樂不停播✨ 讓一級棒陪伴你的每時每刻💕 2026-10-28 15:26",
+                "title": "【綜藝一級棒】24小時直播 歡樂不停播✨ 讓一級棒陪伴你的每時每刻💕 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/9gx5EIyHmsw/hqdefault.jpg",
                 "channel": "綜藝一級棒"
             },
             {
-                "id": "QMWZl6-1Qx8",
-                "title": "🔴【台灣龍捲風】甘～安～捏～高清版本24小時不間斷直播 台灣吵架第一品牌出爐 懷念金句挖○哩企系｜三立電視 (EP1-320) 2026-10-28 15:27",
-                "thumbnail": "https://i.ytimg.com/vi/QMWZl6-1Qx8/hqdefault.jpg",
-                "channel": "三立娛樂"
+                "id": "Zn_nwouK0pQ",
+                "title": "【24H直播】《光陰的故事》全集馬拉松📺 回到自強一村🏠找回眷村歲月最純真的感動！ 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/Zn_nwouK0pQ/hqdefault.jpg",
+                "channel": "中視經典戲劇"
             },
             {
-                "id": "GBrN5vzJwNc",
-                "title": "🔴【炮仔聲】台灣人說：偷拔蔥，嫁好尪！初次邂逅 從蔥田開始｜24HR LIVE直播 2026-10-28 15:26",
-                "thumbnail": "https://i.ytimg.com/vi/GBrN5vzJwNc/hqdefault.jpg",
-                "channel": "三立娛樂"
+                "id": "H7HIw9E6AHI",
+                "title": "【#超級冰冰Show】24H馬拉松直播🎤大咖雲集 金曲不斷！ 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/H7HIw9E6AHI/hqdefault.jpg",
+                "channel": "民視 超級冰冰Show"
+            },
+            {
+                "id": "DFqBPb7EW5g",
+                "title": "豬哥亮回來啦!! #豬哥亮 24H豬哥秀直播馬拉松   | 四季線上 FastTV 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/DFqBPb7EW5g/hqdefault.jpg",
+                "channel": "四季線上4gTV"
+            },
+            {
+                "id": "iKXmK_l2EeA",
+                "title": "🔴【綜藝玩很大】憲哥 KID 坤達 小鬼 把不可能變可能！讓我們找出那無法被超越的感動！｜ 24小時不間斷直播 Mr.Player 24 Hours Live｜ミスター・プレイヤー｜미스터 플레이어 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/iKXmK_l2EeA/hqdefault.jpg",
+                "channel": "綜藝玩很大 Mr.Player"
+            },
+            {
+                "id": "HOlP1Vff4Gg",
+                "title": "【LIVE】🤹‍♂️🤹‍♂️《飢餓遊戲》一次播到飽 孫協志 王仁甫 許孟哲 蔡黃汝 峮峮🤹‍♂️🤹‍♂️｜24小時不斷電直播｜ Hunger Games 24 Hours Live｜ 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/HOlP1Vff4Gg/hqdefault.jpg",
+                "channel": "飢餓遊戲Hunger Games"
+            },
+            {
+                "id": "xTYgMy0ZMuo",
+                "title": "《新哆啦A夢》🔵馬拉松直播 ｜Muse木棉花 闔家歡 免費看 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/xTYgMy0ZMuo/hqdefault.jpg",
+                "channel": "Muse木棉花-闔家歡"
             },
             {
                 "id": "gPtcGRhIhbw",
-                "title": "🔴《11點熱吵店》24小時不間斷直播｜Melody SERIES 24-Hour Non-Stop Live｜24時間ライブ配信｜시리즈가 왔어요 2026-10-28 15:27",
+                "title": "🔴《11點熱吵店》24小時不間斷直播｜Melody SERIES 24-Hour Non-Stop Live｜24時間ライブ配信｜시리즈가 왔어요 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/gPtcGRhIhbw/hqdefault.jpg",
                 "channel": "Chop Chop Show"
             },
             {
                 "id": "xQwzLc7hWOI",
-                "title": "《綜藝大集合》24H線上直播｜胡瓜、阿翔經典外景綜藝【民視綜藝】 2026-10-28 15:26",
+                "title": "《綜藝大集合》24H線上直播｜胡瓜、阿翔經典外景綜藝【民視綜藝】 2026-12-02 23:30",
                 "thumbnail": "https://i.ytimg.com/vi/xQwzLc7hWOI/hqdefault.jpg",
                 "channel": "民視綜藝娛樂 Formosa TV Entertainments"
+            },
+            {
+                "id": "BmMw93cWGfI",
+                "title": "🔴【我的自由年代】對自由有多大的理解，就有多大的自由！初次邂逅 從城東宿舍開始｜24HR LIVE直播 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/BmMw93cWGfI/hqdefault.jpg",
+                "channel": "三立娛樂"
+            },
+            {
+                "id": "_4as5cttnSk",
+                "title": "🔴 LIVE 姊妹亮起來｜梁赫群、嚴立婷爆笑開聊！婚姻家庭、兩性話題、明星生活趣事｜民視 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/_4as5cttnSk/hqdefault.jpg",
+                "channel": "FTVLifeInfo"
+            },
+            {
+                "id": "2ZPzz7ABQ7Y",
+                "title": "🔴綜藝大熱門經典片段回顧！笑聲不打烊😂快樂不間斷！｜24H不間斷直播｜24 hours Non-Stop｜吳宗憲 LULU 陳漢典｜Hot Door Night 2026-12-02 23:30",
+                "thumbnail": "https://i.ytimg.com/vi/2ZPzz7ABQ7Y/hqdefault.jpg",
+                "channel": "綜藝大熱門 Hot Door Night"
             }
         ],
         "音樂": [
             {
                 "id": "4xDzrJKXOOY",
-                "title": "synthwave radio 🌌 beats to chill/game to 2026-10-28 15:27",
+                "title": "synthwave radio 🌌 beats to chill/game to 2026-12-02 23:31",
                 "thumbnail": "https://i.ytimg.com/vi/4xDzrJKXOOY/hqdefault.jpg",
                 "channel": "Lofi Girl"
             },
             {
                 "id": "5yx6BWlEVcY",
-                "title": "Chillhop Radio - jazzy & lofi hip hop beats 🐾 2026-10-28 15:27",
+                "title": "Chillhop Radio - jazzy & lofi hip hop beats 🐾 2026-12-02 23:31",
                 "thumbnail": "https://i.ytimg.com/vi/5yx6BWlEVcY/hqdefault.jpg",
                 "channel": "Chillhop Music"
             },
             {
+                "id": "7NOSDKb0HlU",
+                "title": "lofi hip hop radio - beats to study/relax to 🐾 2026-12-02 23:32",
+                "thumbnail": "https://i.ytimg.com/vi/7NOSDKb0HlU/hqdefault.jpg",
+                "channel": "Chillhop Music"
+            },
+            {
                 "id": "rFZHOHl-L8A",
-                "title": "lofi hip hop radio 📚 beats to relax/study to 2026-10-28 15:27",
+                "title": "lofi hip hop radio 📚 beats to relax/study to 2026-12-02 23:31",
                 "thumbnail": "https://i.ytimg.com/vi/rFZHOHl-L8A/hqdefault.jpg",
                 "channel": "Lofi Girl"
             },
             {
                 "id": "S_MOd40zlYU",
-                "title": "dark ambient radio 🌃 music to escape/dream to 2026-10-28 15:27",
+                "title": "dark ambient radio 🌃 music to escape/dream to 2026-12-02 23:32",
                 "thumbnail": "https://i.ytimg.com/vi/S_MOd40zlYU/hqdefault.jpg",
                 "channel": "Lofi Girl"
             },
             {
-                "id": "xORCbIptqcc",
-                "title": "sleep ambient music 💤 relaxing radio to fall asleep to 2026-10-28 15:27",
-                "thumbnail": "https://i.ytimg.com/vi/xORCbIptqcc/hqdefault.jpg",
-                "channel": "Lofi Girl"
+                "id": "yf5NOyy1SXU",
+                "title": "Soft Lofi Room 🎧 Chill Vibes for Peaceful Study & Relaxation 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/yf5NOyy1SXU/hqdefault.jpg",
+                "channel": "Lofi Tone Art"
             },
             {
                 "id": "JD-kMIpDfnY",
-                "title": "lofi hip hop radio 💤 beats to sleep/chill to 2026-10-28 15:27",
+                "title": "lofi hip hop radio 💤 beats to sleep/chill to 2026-12-02 23:31",
                 "thumbnail": "https://i.ytimg.com/vi/JD-kMIpDfnY/hqdefault.jpg",
                 "channel": "Lofi Girl"
             },
             {
                 "id": "E2vONfzoyRI",
-                "title": "jazz lofi radio 🎷 beats to chill/study to 2026-10-28 15:27",
+                "title": "jazz lofi radio 🎷 beats to chill/study to 2026-12-02 23:32",
                 "thumbnail": "https://i.ytimg.com/vi/E2vONfzoyRI/hqdefault.jpg",
                 "channel": "Lofi Girl"
             },
             {
+                "id": "4t4AQ15yj1M",
+                "title": "christmas lofi radio 🎄 cozy ambience to relax to 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/4t4AQ15yj1M/hqdefault.jpg",
+                "channel": "Lofi Girl"
+            },
+            {
                 "id": "erUTqlcsDJI",
-                "title": "LO:FI 2026-10-28 15:27",
+                "title": "LO:FI 2026-12-02 23:32",
                 "thumbnail": "https://i.ytimg.com/vi/erUTqlcsDJI/hqdefault.jpg",
                 "channel": "InYourChill"
             },
             {
+                "id": "1Tl2FtV06qo",
+                "title": "asian lofi radio ⛩️ beats to relax/study to 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/1Tl2FtV06qo/hqdefault.jpg",
+                "channel": "Lofi Girl"
+            },
+            {
                 "id": "3PFJ9SETS4M",
-                "title": "lofi house radio 🌅  lounge music to vibe/chill to 2026-10-28 15:27",
+                "title": "lofi house radio 🌅  lounge music to vibe/chill to 2026-12-02 23:31",
                 "thumbnail": "https://i.ytimg.com/vi/3PFJ9SETS4M/hqdefault.jpg",
                 "channel": "Lofi Girl"
             },
             {
-                "id": "qGohtGC5Rtk",
-                "title": "Study With Me 📚 Pomodoro 2026-10-28 15:28",
-                "thumbnail": "https://i.ytimg.com/vi/qGohtGC5Rtk/hqdefault.jpg",
+                "id": "VAlMDl00mYY",
+                "title": "sleep lofi radio 🌌 relaxing music to sleep/dream to 2026-12-02 23:32",
+                "thumbnail": "https://i.ytimg.com/vi/VAlMDl00mYY/hqdefault.jpg",
                 "channel": "Lofi Girl"
             },
             {
-                "id": "A8jDx9TLMQc",
-                "title": "relaxing jazz music 🌹 cozy radio to study/chill to 2026-10-28 15:28",
-                "thumbnail": "https://i.ytimg.com/vi/A8jDx9TLMQc/hqdefault.jpg",
-                "channel": "Lofi Girl"
+                "id": "zBRFf8gAsR8",
+                "title": "24/7 Lofi Radio | Rainy Cafe & Cozy Ocean Beats ☕🌧️ Chill Beats to Study/Sleep/Relax 2026-12-02 23:32",
+                "thumbnail": "https://i.ytimg.com/vi/zBRFf8gAsR8/hqdefault.jpg",
+                "channel": "Calm Lofi Room"
             },
             {
-                "id": "7oHxpusmRfU",
-                "title": "🔴 Cozy Lofi Room Radio 🎧 Chill Lofi Beats to Study, Work & Relax 2026-10-28 15:27",
-                "thumbnail": "https://i.ytimg.com/vi/7oHxpusmRfU/hqdefault.jpg",
-                "channel": "Lofi All Day"
+                "id": "FWjZ0x2M8og",
+                "title": "lofi hip hop radio 😴 sad & sleepy beats 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/FWjZ0x2M8og/hqdefault.jpg",
+                "channel": "the bootleg boy"
             },
             {
-                "id": "blAFxjhg62k",
-                "title": "Coffee Shop Radio  - 24/7 Chill Lo-Fi & Jazzy Beats 2026-10-28 15:27",
-                "thumbnail": "https://i.ytimg.com/vi/blAFxjhg62k/hqdefault.jpg",
+                "id": "2QWVZkuTU4s",
+                "title": "Sofa Lofi Chillhop 🛋️ Beats to Study, Relax & Unwind at Night 🎵 2026-12-02 23:32",
+                "thumbnail": "https://i.ytimg.com/vi/2QWVZkuTU4s/hqdefault.jpg",
+                "channel": "Lofi Tone Art"
+            },
+            {
+                "id": "AvuggIKSDDE",
+                "title": "Focused & Unbothered ✨ | 24/7 Smooth R&B Neo Soul LoFi 2026-12-02 23:32",
+                "thumbnail": "https://i.ytimg.com/vi/AvuggIKSDDE/hqdefault.jpg",
+                "channel": "SOULFI ROOM"
+            },
+            {
+                "id": "Oblb4xGO6k4",
+                "title": "Boom Bap Hip Hop Instrumental Radio 24/7 | Beats to Work & Chill 🎧 2026-12-02 23:32",
+                "thumbnail": "https://i.ytimg.com/vi/Oblb4xGO6k4/hqdefault.jpg",
+                "channel": "Vibin' 🎼"
+            },
+            {
+                "id": "uWzSqdcfPZw",
+                "title": "lofi hip hop radio – beats to sleep/study/relax to ☕ 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/uWzSqdcfPZw/hqdefault.jpg",
                 "channel": "STEEZYASFUCK"
             },
             {
-                "id": "nD1RB9cv0QA",
-                "title": "90's Lofi City 🌧️ Rainy Lofi Hip Hop ~ Lofi Music & Rain Sounds ☔️ Lofi Rain Playlist 2026-10-28 15:27",
-                "thumbnail": "https://i.ytimg.com/vi/nD1RB9cv0QA/hqdefault.jpg",
-                "channel": "Retro-Rhythm"
-            },
-            {
-                "id": "0sfDth4lMLc",
-                "title": "24/7 halloween ambience 🎃 spooky lofi to get chills to 2026-10-28 15:27",
-                "thumbnail": "https://i.ytimg.com/vi/0sfDth4lMLc/hqdefault.jpg",
-                "channel": "Lofi Girl"
-            },
-            {
-                "id": "nI725iVsyoQ",
-                "title": "24/7 deep sleep music 🌌 calm ambient to sleep & dream to 2026-10-28 15:27",
-                "thumbnail": "https://i.ytimg.com/vi/nI725iVsyoQ/hqdefault.jpg",
-                "channel": "Lofi Girl"
-            },
-            {
-                "id": "iGrNfdwlCnw",
-                "title": "🔴 LIVE | ☀️ Pokémon Cozy Study Lofi | 24/7 Focus Radio 📚 2026-10-28 15:27",
-                "thumbnail": "https://i.ytimg.com/vi/iGrNfdwlCnw/hqdefault.jpg",
-                "channel": "Rest Point Lofi"
-            },
-            {
                 "id": "T9Pc6kCs4E0",
-                "title": "Live 24/7 Soulful Groovy Jazz x Hip Hop Mix – Lofi Chill Beats Radio 2026-10-28 15:28",
+                "title": "Live 24/7 Soulful Groovy Jazz x Hip Hop Mix – Lofi Chill Beats Radio 2026-12-02 23:32",
                 "thumbnail": "https://i.ytimg.com/vi/T9Pc6kCs4E0/hqdefault.jpg",
                 "channel": "Wah Putra"
+            },
+            {
+                "id": "DkXyEx0MMBE",
+                "title": "Chill & Relax Jazz Hiphop | 90s Boom Bap Instrumental Mix. | LIVE🔴 24/7 2026-12-02 23:31",
+                "thumbnail": "https://i.ytimg.com/vi/DkXyEx0MMBE/hqdefault.jpg",
+                "channel": "Sediment Grooves"
             }
         ],
         "運動": [
             {
+                "id": "d4zDorDl5UE",
+                "title": "Channels Television -- Live Stream 2026-12-02 23:33",
+                "thumbnail": "https://i.ytimg.com/vi/d4zDorDl5UE/hqdefault.jpg",
+                "channel": "Channels Television"
+            },
+            {
                 "id": "uLWEssCrXYc",
-                "title": "LIVE: talkSPORT 24/7 🚨 2026-10-28 15:28",
+                "title": "LIVE: talkSPORT 24/7 🚨 2026-12-02 23:33",
                 "thumbnail": "https://i.ytimg.com/vi/uLWEssCrXYc/hqdefault.jpg",
                 "channel": "talkSPORT"
             },
             {
+                "id": "YA1ruaeoZZY",
+                "title": "LIVE NOW: FloRacing 24/7 2026-12-02 23:34",
+                "thumbnail": "https://i.ytimg.com/vi/YA1ruaeoZZY/hqdefault.jpg",
+                "channel": "FloRacing"
+            },
+            {
                 "id": "9aMu8HuYpRk",
-                "title": "FloHockey 24/7 2026-10-28 15:29",
+                "title": "FloHockey 24/7 2026-12-02 23:34",
                 "thumbnail": "https://i.ytimg.com/vi/9aMu8HuYpRk/hqdefault.jpg",
                 "channel": "FloHockey"
             },
             {
-                "id": "u90pwZFxPtE",
-                "title": "Bangladesh vs West Indies | 1st Test | Day 1 | West Indies tour of Bangladesh 2026 2026-10-28 15:28",
-                "thumbnail": "https://i.ytimg.com/vi/u90pwZFxPtE/hqdefault.jpg",
-                "channel": "Rabbitholebd Sports"
-            },
-            {
-                "id": "MtewhyvW0fA",
-                "title": "Bangladesh vs West Indies 1st Test Live Score | BAN vs WI 1st Test Day 1 Live Audio Commentary 2026-10-28 15:28",
-                "thumbnail": "https://i.ytimg.com/vi/MtewhyvW0fA/hqdefault.jpg",
-                "channel": "Chandan Commentary"
+                "id": "bqRBvWSkWsA",
+                "title": "SOMOY TV LIVE | সময় টিভি লাইভ | সরাসরি সময় টিভি | LIVE STREAMING | 4K LIVE STREAMING | SOMOY TV 2026-12-02 23:35",
+                "thumbnail": "https://i.ytimg.com/vi/bqRBvWSkWsA/hqdefault.jpg",
+                "channel": "SOMOY TV"
             },
             {
                 "id": "PMDQ82w1pAE",
-                "title": "Official Yahoo Sports Network: 24/7 Live Stream 🔴 2026-10-28 15:29",
+                "title": "Official Yahoo Sports Network: 24/7 Live Stream 🔴 2026-12-02 23:34",
                 "thumbnail": "https://i.ytimg.com/vi/PMDQ82w1pAE/hqdefault.jpg",
                 "channel": "Yahoo! Sports"
+            },
+            {
+                "id": "wkkK1uOEfNw",
+                "title": "Lawson Afternoon Sports with King Eben Live on Lawson TV & 96.3 FM |Wednesday,2nd December,2026 2026-12-02 23:34",
+                "thumbnail": "https://i.ytimg.com/vi/wkkK1uOEfNw/hqdefault.jpg",
+                "channel": " LAWSON RADIO 96.3 FM"
             }
         ],
         "即時影像": [
             {
                 "id": "UCG1aXVO8H8",
-                "title": "【4K】台東多良車站即時影像 Taitung Duoliang Station Live Camera 2026-10-28 15:29",
+                "title": "【4K】台東多良車站即時影像 Taitung Duoliang Station Live Camera 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/UCG1aXVO8H8/hqdefault.jpg",
                 "channel": "Amazing Taitung 台東就醬玩"
             },
             {
                 "id": "KyT4qSK8lJo",
-                "title": "台灣地震監視(地震速報、強震即時警報) 2026-10-28 15:29",
+                "title": "台灣地震監視(地震速報、強震即時警報) 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/KyT4qSK8lJo/hqdefault.jpg",
                 "channel": "台灣地震監視"
             },
             {
                 "id": "91PfFoqvuUk",
-                "title": "【4K】Taiwan Taoyuan International Airport (TPE/RCTP) Live Camera 24/7 桃園國際機場即時影像｜桃園機場 2026-10-28 15:29",
+                "title": "【4K】Taiwan Taoyuan International Airport (TPE/RCTP) Live Camera 24/7 桃園國際機場即時影像｜桃園機場 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/91PfFoqvuUk/hqdefault.jpg",
                 "channel": "Taoyuan Travel | Taiwan"
             },
             {
                 "id": "z_fY1pj1VBw",
-                "title": "【Taipei Live Cam】象山看台北 - 4K即時影像 | Overlooking Taipei at the top of Xiangshan | 象山から望む台北 | Taipei 101 2026-10-28 15:29",
+                "title": "【Taipei Live Cam】象山看台北 - 4K即時影像 | Overlooking Taipei at the top of Xiangshan | 象山から望む台北 | Taipei 101 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/z_fY1pj1VBw/hqdefault.jpg",
                 "channel": "LIVE Taipei | Taipei City Official Live Camera"
             },
             {
+                "id": "j2L_559nCjc",
+                "title": "4K Live cam-Alishan【阿里山美景4K直播】-二延平步道 Eryanping Trail 2026-12-02 23:35",
+                "thumbnail": "https://i.ytimg.com/vi/j2L_559nCjc/hqdefault.jpg",
+                "channel": "Alishan National Scenic Area"
+            },
+            {
                 "id": "2lVMTs_Fj0M",
-                "title": "[Live][01] 合歡山武嶺亭即時影像 Wuling Hehuanshan Taiwan #武嶺 #合歡山武嶺亭 2026-10-28 15:29",
+                "title": "[Live][01] 合歡山武嶺亭即時影像 Wuling Hehuanshan Taiwan #武嶺 #合歡山武嶺亭 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/2lVMTs_Fj0M/hqdefault.jpg",
                 "channel": "台灣即時影像監視器"
             },
             {
                 "id": "Ndo_8RuefH4",
-                "title": "【Taipei Live Cam】大稻埕碼頭 - 4K即時影像 | Taipei Dadaocheng Wharf | 台北大稲埕埠頭 2026-10-28 15:29",
+                "title": "【Taipei Live Cam】大稻埕碼頭 - 4K即時影像 | Taipei Dadaocheng Wharf | 台北大稲埕埠頭 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/Ndo_8RuefH4/hqdefault.jpg",
                 "channel": "LIVE Taipei | Taipei City Official Live Camera"
             },
             {
                 "id": "GUCaVR88ZFU",
-                "title": "Shihmen Reservoir Live Cam 石門水庫即時影像 2026-10-28 15:30",
+                "title": "Shihmen Reservoir Live Cam 石門水庫即時影像 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/GUCaVR88ZFU/hqdefault.jpg",
                 "channel": "Taoyuan Travel | Taiwan"
             },
             {
                 "id": "C03Itx8iSC0",
-                "title": "高雄壽山情人觀景台 4K即時影像 | Kaohsiung Shoushan Lovers' Viewing Platform 4K Live Camera 2026-10-28 15:30",
+                "title": "高雄壽山情人觀景台 4K即時影像 | Kaohsiung Shoushan Lovers' Viewing Platform 4K Live Camera 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/C03Itx8iSC0/hqdefault.jpg",
                 "channel": "高雄旅遊網"
             },
             {
+                "id": "wWEnxWA7nnY",
+                "title": "🔴 TPE 4K桃園國際機場 北跑道觀景台即時影像｜Taoyuan International Airport North Runway Live plane spotting 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/wWEnxWA7nnY/hqdefault.jpg",
+                "channel": "Taoyuan Airport"
+            },
+            {
                 "id": "xwAWSh35uuw",
-                "title": "淡水漁人碼頭即時影像 Tamsui Fisherman's Wharf Live Camera | 新北觀光即時影像 2026-10-28 15:30",
+                "title": "淡水漁人碼頭即時影像 Tamsui Fisherman's Wharf Live Camera | 新北觀光即時影像 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/xwAWSh35uuw/hqdefault.jpg",
                 "channel": "New Taipei City Tour"
             },
             {
                 "id": "y3_x8el5ZJY",
-                "title": "🔴 TPE 4K桃園國際機場 南跑道觀景台即時影像｜Taoyuan International Airport South Runway Live plane spotting 2026-10-28 15:29",
+                "title": "🔴 TPE 4K桃園國際機場 南跑道觀景台即時影像｜Taoyuan International Airport South Runway Live plane spotting 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/y3_x8el5ZJY/hqdefault.jpg",
                 "channel": "Taoyuan Airport"
             },
             {
                 "id": "6kUEK3LVrro",
-                "title": "【4K】台東池上天堂路即時影像 Taitung Chihshang Live Camera 2026-10-28 15:29",
+                "title": "【4K】台東池上天堂路即時影像 Taitung Chihshang Live Camera 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/6kUEK3LVrro/hqdefault.jpg",
                 "channel": "Amazing Taitung 台東就醬玩"
             },
             {
-                "id": "lhXXhDyjFtI",
-                "title": "【4K Live Camera】台中望高寮4K即時影像｜Taichung Wang Gao Liao 4K Live Camera 2026-10-28 15:29",
-                "thumbnail": "https://i.ytimg.com/vi/lhXXhDyjFtI/hqdefault.jpg",
-                "channel": "大玩台中-臺中觀光旅遊局"
-            },
-            {
                 "id": "LSkq-wHMxQY",
-                "title": "【4K】台東南橫埡口即時影像 Taitung Southern Cross-Island Yakou Live Camera 2026-10-28 15:30",
+                "title": "【4K】台東南橫埡口即時影像 Taitung Southern Cross-Island Yakou Live Camera 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/LSkq-wHMxQY/hqdefault.jpg",
                 "channel": "Amazing Taitung 台東就醬玩"
             },
             {
+                "id": "lhXXhDyjFtI",
+                "title": "【4K Live Camera】台中望高寮4K即時影像｜Taichung Wang Gao Liao 4K Live Camera 2026-12-02 23:35",
+                "thumbnail": "https://i.ytimg.com/vi/lhXXhDyjFtI/hqdefault.jpg",
+                "channel": "大玩台中-臺中觀光旅遊局"
+            },
+            {
                 "id": "rvc1klNIgQc",
-                "title": "【4K Live】鹿野高台-花東縱谷即時影像｜Taitung Luye Highland｜4K Live Camera 2026-10-28 15:29",
+                "title": "【4K Live】鹿野高台-花東縱谷即時影像｜Taitung Luye Highland｜4K Live Camera 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/rvc1klNIgQc/hqdefault.jpg",
                 "channel": "ervnsa"
             },
             {
-                "id": "34h_Cy_n0Ok",
-                "title": "【Taipei Live Cam】劍潭山微風平台 - 4K即時影像 | Jiantanshan Weifeng Observatory | 剣潭山微風デッキ 2026-10-28 15:29",
-                "thumbnail": "https://i.ytimg.com/vi/34h_Cy_n0Ok/hqdefault.jpg",
+                "id": "fP4ecxfsJos",
+                "title": "【Taipei Live Cam】大佳河濱公園 - 4K即時影像 | Taipei Dajia Riverside Park | 台北大佳河濱公園 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/fP4ecxfsJos/hqdefault.jpg",
+                "channel": "LIVE Taipei | Taipei City Official Live Camera"
+            },
+            {
+                "id": "uvwfYzwY8tg",
+                "title": "【Taipei Live Cam】碧山巖 - 4K即時影像 | Bishan Temple | 碧山巌開漳聖王廟 | TAIPEI 101 2026-12-02 23:35",
+                "thumbnail": "https://i.ytimg.com/vi/uvwfYzwY8tg/hqdefault.jpg",
                 "channel": "LIVE Taipei | Taipei City Official Live Camera"
             },
             {
                 "id": "uh_yNAE01w8",
-                "title": "【Kinmen Live】金門建功嶼即時影像｜Kinmen Jiangong Islet 4K Live Camera 2026-10-28 15:30",
+                "title": "【Kinmen Live】金門建功嶼即時影像｜Kinmen Jiangong Islet 4K Live Camera 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/uh_yNAE01w8/hqdefault.jpg",
                 "channel": "樂遊金門"
             },
             {
                 "id": "BnPoNatG-HE",
-                "title": "高雄蓮池潭4K即時影像 Kaohsiung Lianchihtan (Lotus Pond)  4K Live Camera 2026-10-28 15:30",
+                "title": "高雄蓮池潭4K即時影像 Kaohsiung Lianchihtan (Lotus Pond)  4K Live Camera 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/BnPoNatG-HE/hqdefault.jpg",
                 "channel": "高雄旅遊網"
             },
             {
-                "id": "TY4qQElcUrA",
-                "title": "【4K】台東華源曙光觀景台即時影像 Taitung Huayuan Live Camera 2026-10-28 15:30",
-                "thumbnail": "https://i.ytimg.com/vi/TY4qQElcUrA/hqdefault.jpg",
-                "channel": "Amazing Taitung 台東就醬玩"
-            },
-            {
                 "id": "ZdqHgQwvZOw",
-                "title": "【Live Cam】東海岸即時影像 - 金樽遊憩區｜Jinzun｜金樽休憩エリア 2160p 2026-10-28 15:29",
+                "title": "【Live Cam】東海岸即時影像 - 金樽遊憩區｜Jinzun｜金樽休憩エリア 2160p 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/ZdqHgQwvZOw/hqdefault.jpg",
                 "channel": "東部海岸國家風景區管理處"
             },
             {
-                "id": "VqS_Y8ZCj6M",
-                "title": "【4K】台東杉原灣即時影像 Taitung Shanyuan Bay Live Camera 2026-10-28 15:30",
-                "thumbnail": "https://i.ytimg.com/vi/VqS_Y8ZCj6M/hqdefault.jpg",
+                "id": "TY4qQElcUrA",
+                "title": "【4K】台東華源曙光觀景台即時影像 Taitung Huayuan Live Camera 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/TY4qQElcUrA/hqdefault.jpg",
                 "channel": "Amazing Taitung 台東就醬玩"
             },
             {
                 "id": "B6eki-0-w0g",
-                "title": "4K Live cam-Alishan【阿里山美景4K直播】-奮起湖 Fenqihu 2026-10-28 15:30",
+                "title": "4K Live cam-Alishan【阿里山美景4K直播】-奮起湖 Fenqihu 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/B6eki-0-w0g/hqdefault.jpg",
                 "channel": "Alishan National Scenic Area"
             },
             {
-                "id": "JhQuR77AR7U",
-                "title": "【Live Cam】東海岸即時影像 - 都歷遊客中心｜Torik Visitor Center｜都歷ビジターセンター 2160p 2026-10-28 15:30",
-                "thumbnail": "https://i.ytimg.com/vi/JhQuR77AR7U/hqdefault.jpg",
-                "channel": "東部海岸國家風景區管理處"
-            },
-            {
-                "id": "xxMRjVwCQ3o",
-                "title": "烘爐地即時影像 Hunglodei Live Camera | 新北觀光即時影像 2026-10-28 15:29",
-                "thumbnail": "https://i.ytimg.com/vi/xxMRjVwCQ3o/hqdefault.jpg",
-                "channel": "New Taipei City Tour"
-            },
-            {
                 "id": "My-tDEttvXg",
-                "title": "🔴【LIVE】桃園機場北跑道即時影像 & 塔台通訊｜Taiwan Taoyuan Int'l Airport (RCTP/TPE) ATC & CAM 24/7 2026-10-28 15:29",
+                "title": "🔴【LIVE】桃園機場北跑道即時影像 & 塔台通訊｜Taiwan Taoyuan Int'l Airport (RCTP/TPE) ATC & CAM 24/7 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/My-tDEttvXg/hqdefault.jpg",
                 "channel": "TWSkyWave 空中電波"
             },
             {
-                "id": "UX4FTHVXcz4",
-                "title": "【Live】陽明山國家公園 擎天崗 360 4K 全景即時影像 #360看見台灣 #陽明山國家公園 #擎天崗 2026-10-28 15:30",
-                "thumbnail": "https://i.ytimg.com/vi/UX4FTHVXcz4/hqdefault.jpg",
-                "channel": "陽明山國家公園管理處INFO"
+                "id": "NOZVUBsCDEI",
+                "title": "🔴【LIVE】Taiwan Taoyuan Int'l Airport (RCTP/TPE) ATC Tracking｜臺灣桃園國際機場｜即時航班動態＆塔台通訊 2026-12-02 23:35",
+                "thumbnail": "https://i.ytimg.com/vi/NOZVUBsCDEI/hqdefault.jpg",
+                "channel": "TWSkyWave 空中電波"
             },
             {
                 "id": "RzwHRRUPccU",
-                "title": "Ⓔ-08-🔴Live 24H 九份老街 入口處 新北市 瑞芳區 人流車流即時影像》「黃金山城」九份老街 專屬 Jazz爵士曲風 🎧 歌曲已上線，💥禿鷹Music 獨播 #九份老街 #九份 🅣Ⓙ08 2026-10-28 15:30",
+                "title": "Ⓔ-08-🔴Live 24H 九份老街 入口處 新北市 瑞芳區 人流車流即時影像》「黃金山城」九份老街 專屬 Jazz爵士曲風 🎧 歌曲已上線，💥禿鷹Music 獨播 #九份老街 #九份 🅣Ⓙ08 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/RzwHRRUPccU/hqdefault.jpg",
                 "channel": "禿鷹 x TUI Hz"
             },
             {
+                "id": "pmM2CeSAx0I",
+                "title": "Live Cam Taiwan Taipei City 台湾、台北のライブカメラ川岸の夜景 給大家放鬆的畫面和音樂, 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/pmM2CeSAx0I/hqdefault.jpg",
+                "channel": "Taiwan Taipei Jacky"
+            },
+            {
                 "id": "oxM2E0SBITA",
-                "title": "🔴 Live-Taipei 台北市 重要路口 即時影像 台北市專屬 🎧 終極應援歌曲已上線 💥禿鷹Music 獨播 24H Taipei , Taiwan 》 天氣、車流人流狀況 🅣ⓉⓅ80-Ⓟ-03 2026-10-28 15:29",
+                "title": "🔴 Live-Taipei 台北市 重要路口 即時影像 台北市專屬 🎧 終極應援歌曲已上線 💥禿鷹Music 獨播 24H Taipei , Taiwan 》 天氣、車流人流狀況 🅣ⓉⓅ80-Ⓟ-03 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/oxM2E0SBITA/hqdefault.jpg",
                 "channel": "禿鷹 x TUI Hz"
             },
             {
-                "id": "_hx5akJfzso",
-                "title": "🔴【LIVE】高雄國際機場即時影像 & 塔台通訊｜Taiwan Kaohsiung Int'l Airport (RCKH/KHH) ATC & CAM 24/7 2026-10-28 15:30",
-                "thumbnail": "https://i.ytimg.com/vi/_hx5akJfzso/hqdefault.jpg",
-                "channel": "TWSkyWave 空中電波"
-            },
-            {
                 "id": "FbB8WDUXXqU",
-                "title": "[4K] 白沙灣即時影像 Baisha Bay Live Camera 2026-10-28 15:29",
+                "title": "[4K] 白沙灣即時影像 Baisha Bay Live Camera 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/FbB8WDUXXqU/hqdefault.jpg",
                 "channel": "北觀國家風景區管理處"
             },
             {
                 "id": "KpB5CMofRI8",
-                "title": "Ⓓ-08🔴 Live-高雄市 重要路口 即時影像 啦啦隊應援曲 x Jazz爵士曲風 🎧 歌曲已上線，💥禿鷹Music 獨播  24H Kaohsiung, Taiwan 》 天氣、車流人流 🅣Ⓚ16 2026-10-28 15:29",
+                "title": "Ⓓ-08🔴 Live-高雄市 重要路口 即時影像 啦啦隊應援曲 x Jazz爵士曲風 🎧 歌曲已上線，💥禿鷹Music 獨播  24H Kaohsiung, Taiwan 》 天氣、車流人流 🅣Ⓚ16 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/KpB5CMofRI8/hqdefault.jpg",
                 "channel": "禿鷹 x TUI Hz"
             },
             {
                 "id": "Nz9-_x5ecWc",
-                "title": "[Live][61] 淡江大橋即時影像路況 #淡江大橋 #路況直播 2026-10-28 15:29",
+                "title": "[Live][61] 淡江大橋即時影像路況 #淡江大橋 #路況直播 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/Nz9-_x5ecWc/hqdefault.jpg",
                 "channel": "台灣即時影像監視器"
             },
             {
+                "id": "6Y97q9KrhwA",
+                "title": "阿里山國家森林遊樂區小笠原平台觀日出直播 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/6Y97q9KrhwA/hqdefault.jpg",
+                "channel": "國家森林遊樂區即時影像"
+            },
+            {
                 "id": "P0CYZnOGxHU",
-                "title": "Ⓓ-01🔴 Live-台南市 重要路口 即時影像 台南市專屬 🎧 終極應援歌曲已上線 💥禿鷹Music 獨播 24H Tainan, Taiwan 》 24/7, 365 天氣、車流人流 🅣ⓉⓃ48 2026-10-28 15:29",
+                "title": "Ⓓ-01🔴 Live-台南市 重要路口 即時影像 台南市專屬 🎧 終極應援歌曲已上線 💥禿鷹Music 獨播 24H Tainan, Taiwan 》 24/7, 365 天氣、車流人流 🅣ⓉⓃ48 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/P0CYZnOGxHU/hqdefault.jpg",
                 "channel": "禿鷹 x TUI Hz"
             },
             {
-                "id": "53tHc92PDfE",
-                "title": "🔴Ⓒ-10- Live-台中市 重要路口 即時影像 台中市專屬 🎧 終極應援歌曲已上線 💥禿鷹Music 獨播 24H Taichung, Taiwan 》 24/7 天氣、車流人流 🅣🅣ⓉⒸ16 2026-10-28 15:29",
-                "thumbnail": "https://i.ytimg.com/vi/53tHc92PDfE/hqdefault.jpg",
-                "channel": "禿鷹 x TUI Hz"
-            },
-            {
                 "id": "ZjuY4qKaj40",
-                "title": "[4K] 野柳地質公園即時影像 Yehliu Geopark Live Camera 2026-10-28 15:29",
+                "title": "[4K] 野柳地質公園即時影像 Yehliu Geopark Live Camera 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/ZjuY4qKaj40/hqdefault.jpg",
                 "channel": "北觀國家風景區管理處"
             },
             {
-                "id": "miLHWPexR3w",
-                "title": "【墾丁LIVE】萬里桐即時影像 / 萬里桐浮潛中心提供/ Kenting Wanlitong Live Camera Taiwan 2026-10-28 15:30",
-                "thumbnail": "https://i.ytimg.com/vi/miLHWPexR3w/hqdefault.jpg",
-                "channel": "我愛墾丁旅遊票券中心"
+                "id": "53tHc92PDfE",
+                "title": "🔴Ⓒ-10- Live-台中市 重要路口 即時影像 台中市專屬 🎧 終極應援歌曲已上線 💥禿鷹Music 獨播 24H Taichung, Taiwan 》 24/7 天氣、車流人流 🅣🅣ⓉⒸ16 2026-12-02 23:35",
+                "thumbnail": "https://i.ytimg.com/vi/53tHc92PDfE/hqdefault.jpg",
+                "channel": "禿鷹 x TUI Hz"
             },
             {
                 "id": "l8Qe7QI_iHQ",
-                "title": "🔴Ⓟ-05-新北市 重要路口 即時影像 淡江大橋》 新北市專屬 🎧 終極應援歌曲已上線 24H Live-New Taipei City, Taiwan 》天氣、車流人流 🅣ⓃⓉⓅ26 2026-10-28 15:30",
+                "title": "🔴Ⓟ-05-新北市 重要路口 即時影像 淡江大橋》 新北市專屬 🎧 終極應援歌曲已上線 24H Live-New Taipei City, Taiwan 》天氣、車流人流 🅣ⓃⓉⓅ26 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/l8Qe7QI_iHQ/hqdefault.jpg",
                 "channel": "禿鷹 x TUI Hz"
             },
             {
                 "id": "X_fchztvqI0",
-                "title": "【Live Cam】東海岸即時影像 - 三仙台｜Sanxiantai｜三仙台（さんせんたい）風景区 2160p 2026-10-28 15:29",
+                "title": "【Live Cam】東海岸即時影像 - 三仙台｜Sanxiantai｜三仙台（さんせんたい）風景区 2160p 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/X_fchztvqI0/hqdefault.jpg",
                 "channel": "東部海岸國家風景區管理處"
             },
             {
-                "id": "Oeb_kQmdlcg",
-                "title": "🔴【24H直播】看火車即時影像：台南永康康橋大道平交道（Railcam Taiwan）｜浪漫、療癒系音樂輪播｜英語・華語・韓語｜24/7》康橋大道與東橋一路口南桿即時影像》  🅣ⓁⓈ204 Ⓒ-07 2026-10-28 15:30",
-                "thumbnail": "https://i.ytimg.com/vi/Oeb_kQmdlcg/hqdefault.jpg",
-                "channel": "禿鷹 x TUI Hz"
-            },
-            {
                 "id": "NA03F_l4KQE",
-                "title": "Ⓑ-07-🔴Live-基隆市 重要路口 即時影像 24H Keelung City, Taiwan》 24/7, 365 天氣、地震、車流人流狀況  Love Song 🅣ⓁⓈ204 2026-10-28 15:29",
+                "title": "Ⓑ-07-🔴Live-基隆市 重要路口 即時影像 24H Keelung City, Taiwan》 24/7, 365 天氣、地震、車流人流狀況  Love Song 🅣ⓁⓈ204 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/NA03F_l4KQE/hqdefault.jpg",
                 "channel": "禿鷹 x TUI Hz"
             },
             {
                 "id": "pBbFeqzsTE8",
-                "title": "Ⓔ-03🔴 桃園市 以及 大溪老街 重要路口 即時影像 桃園市專屬 🎧 應援歌曲 💥禿鷹Music 獨播 Live-Taoyuan, Taiwan 24H》 24/7 天氣、車流人流狀況 🅣ⓉⓎ16 2026-10-28 15:29",
+                "title": "Ⓔ-03🔴 桃園市 以及 大溪老街 重要路口 即時影像 桃園市專屬 🎧 應援歌曲 💥禿鷹Music 獨播 Live-Taoyuan, Taiwan 24H》 24/7 天氣、車流人流狀況 🅣ⓉⓎ16 2026-12-02 23:35",
                 "thumbnail": "https://i.ytimg.com/vi/pBbFeqzsTE8/hqdefault.jpg",
                 "channel": "禿鷹 x TUI Hz"
             },
             {
-                "id": "TUYZ7-9-rWw",
-                "title": "【Keelung Live Cam】基隆海洋廣場 - 4K即時影像｜Keelung Maritime Plaza 2026-10-28 15:29",
-                "thumbnail": "https://i.ytimg.com/vi/TUYZ7-9-rWw/hqdefault.jpg",
-                "channel": "中嘉新聞"
+                "id": "AWTTQ1uu1os",
+                "title": "🔴Live-Ⓐ-03-新北市 板橋區 重要路口 即時影像 新北市專屬 🎧 終極應援歌曲已上線 💥禿鷹Music 獨播 24/7, 365 24H 》天氣、車流人流狀況 🅣ⓃⓉⓅ26 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/AWTTQ1uu1os/hqdefault.jpg",
+                "channel": "禿鷹 x TUI Hz"
+            },
+            {
+                "id": "4MA7hTv7TTs",
+                "title": "🔴國道 ❶ 號即時影像－國道1號天氣、車流人流 獨播 💖全球情歌心電台 | 浪漫、心碎、療癒系精選 ｜英語・華語・韓語輪播｜ 24/7, 365 24H 💥禿鷹 Music Ⓔ-02 🅣ⓁⓈ204 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/4MA7hTv7TTs/hqdefault.jpg",
+                "channel": "禿鷹 x TUI Hz"
+            },
+            {
+                "id": "gNWeZsaqD98",
+                "title": "[4K] 觀音山即時影像 Guanyinshan Live Camera 2026-12-02 23:35",
+                "thumbnail": "https://i.ytimg.com/vi/gNWeZsaqD98/hqdefault.jpg",
+                "channel": "北觀國家風景區管理處"
+            },
+            {
+                "id": "Nn5J2rQ2WeY",
+                "title": "【LIVE】松柏嶺受天宮│即時影像│LIVE CAMERA│ライブカメラ│臺灣玄天上帝進香中心│TAIWAN 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/Nn5J2rQ2WeY/hqdefault.jpg",
+                "channel": "ShouTianGong Temple,Songboling,Taiwan-Official Channel"
+            },
+            {
+                "id": "wpcTp32RKPQ",
+                "title": "✈️ 與飛機一起放鬆｜臺灣雙機場 LIVE 🌙 Lo-fi 音樂・放鬆・讀書・工作・療癒｜Taiwan Airports LIVE｜Lo-fi Music for Study & Relax｜24/7 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/wpcTp32RKPQ/hqdefault.jpg",
+                "channel": "TWSkyWave 空中電波"
             },
             {
                 "id": "NA1hVcVgv74",
-                "title": "【360 Live】石榴火車站 360 4K全景即時影像｜Shiliu Station #360看見台灣 2026-10-28 15:30",
+                "title": "【360 Live】石榴火車站 360 4K全景即時影像｜Shiliu Station #360看見台灣 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/NA1hVcVgv74/hqdefault.jpg",
                 "channel": "雲林縣政府"
             },
             {
                 "id": "3FvqMn29jKo",
-                "title": "Ⓑ-06🔴Live-苗栗縣、新竹 重要路口 即時影像- Miaoli County, Taiwan  24H》 24/7, 365 天氣、車流人流狀況 背景音樂 古典鋼琴 🅣ⓅⓅ60 2026-10-28 15:29",
+                "title": "Ⓑ-06🔴Live-苗栗縣、新竹 重要路口 即時影像- Miaoli County, Taiwan  24H》 24/7, 365 天氣、車流人流狀況 背景音樂 古典鋼琴 🅣ⓅⓅ60 2026-12-02 23:36",
                 "thumbnail": "https://i.ytimg.com/vi/3FvqMn29jKo/hqdefault.jpg",
                 "channel": "禿鷹 x TUI Hz"
             },
             {
-                "id": "7TGHHSmCRvA",
-                "title": "Ⓐ-05-🔴Live-花蓮縣 重要路口 即時影像-Hualien County, Taiwan  24H》 24/7, 365 天氣、車流 背景音樂 💖 純淨助眠鋼琴音樂舒緩神經、舒緩壓力 🅣ⓅⓅ45 2026-10-28 15:30",
-                "thumbnail": "https://i.ytimg.com/vi/7TGHHSmCRvA/hqdefault.jpg",
-                "channel": "禿鷹 x TUI Hz"
+                "id": "UUVq4gSu8SE",
+                "title": "【Keelung Live Cam】基隆海洋廣場 - 4K即時影像｜Keelung Maritime Plaza 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/UUVq4gSu8SE/hqdefault.jpg",
+                "channel": "中嘉新聞"
             },
             {
-                "id": "gNWeZsaqD98",
-                "title": "[4K] 觀音山即時影像 Guanyinshan Live Camera 2026-10-28 15:29",
-                "thumbnail": "https://i.ytimg.com/vi/gNWeZsaqD98/hqdefault.jpg",
-                "channel": "北觀國家風景區管理處"
-            },
-            {
-                "id": "wamdV7N__Zg",
-                "title": "新北市淡水區景點(即時影像) 淡水渡船頭 直播 #淡水河 #夕陽 #觀音山 #台北港 #淡水老街河岸 #淡水渡し船乗り場  Du Chuan Tou, Tamsui 2026-10-28 15:29",
-                "thumbnail": "https://i.ytimg.com/vi/wamdV7N__Zg/hqdefault.jpg",
-                "channel": "紅樹林有線電視"
-            },
-            {
-                "id": "0qDDAbNDCfo",
-                "title": "【LIVE】松柏嶺受天宮│門神視角即時影像│LIVE CAMERA│ライブカメラ│臺灣玄天上帝進香中心│TAIWAN 2026-10-28 15:30",
-                "thumbnail": "https://i.ytimg.com/vi/0qDDAbNDCfo/hqdefault.jpg",
-                "channel": "ShouTianGong Temple,Songboling,Taiwan-Official Channel"
-            },
-            {
-                "id": "neu8WGmXJgs",
-                "title": "🔴 TAIWAN LIVE 24/7 | Taipei, Taichung, Kaohsiung | 台灣即時影像 2026-10-28 15:30",
-                "thumbnail": "https://i.ytimg.com/vi/neu8WGmXJgs/hqdefault.jpg",
-                "channel": "World Live Cam 24"
+                "id": "ae_97tPfh0U",
+                "title": "🔴【LIVE】台灣高雄小港機場直播 RCKH/KHH Live Camera ATC  24/7即時影像🔴 2026-12-02 23:36",
+                "thumbnail": "https://i.ytimg.com/vi/ae_97tPfh0U/hqdefault.jpg",
+                "channel": "丹丹的飛機窩"
             }
         ]
     }
